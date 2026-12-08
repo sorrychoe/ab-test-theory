@@ -1,6 +1,6 @@
 .PHONY: all init install data clear
 
-NAME = AB Test Theory
+NAME = AB Test Theories
 
 SHELL := bash
 python := python3
@@ -14,7 +14,7 @@ ifeq ($(OS),Windows_NT)
 endif
 
 all:
-	@echo 'the Make of AB Test Theory'
+	@echo 'the Make of AB Test Theories'
 
 init:
 	$(python) -m pip install $(pip_user_option) --upgrade pip
